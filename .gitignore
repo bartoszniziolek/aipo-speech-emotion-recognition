@@ -1,0 +1,12 @@
+# Local environment
+.env
+.venv/
+.DS_Store
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local dataset
+/data/
